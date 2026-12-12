@@ -1,0 +1,14 @@
+requests
+beautifulsoup4
+lxml
+pandas
+tqdm
+scikit-learn
+Sastrawi
+matplotlib
+seaborn
+wordcloud
+streamlit
+joblib
+jupyter
+gensim

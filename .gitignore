@@ -1,0 +1,12 @@
+# environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.claude/
+
+# teks lengkap berita (hak cipta CNN Indonesia; buat ulang dengan src/scraper.py)
+data/raw/news_raw.csv
+data/raw/test_news.csv
+data/raw/test_urls.csv
+data/raw/scrape_log.txt
+data/processed/news_clean.csv

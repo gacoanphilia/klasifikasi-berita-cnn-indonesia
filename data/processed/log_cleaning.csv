@@ -1,0 +1,9 @@
+Tahap,Jumlah data
+Data mentah,8788
+Hapus judul/isi kosong,8784
+Hanya berita teks (buang video/foto/infografis/kolom),8771
+Hapus duplikat URL,8771
+Hapus duplikat judul,8768
+Hapus duplikat isi,8768
+Hapus near-duplicate,8755
+Hapus isi < 50 kata,8754

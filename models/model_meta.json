@@ -1,0 +1,29 @@
+{
+  "algoritma": "Linear SVM",
+  "parameter_terbaik": {
+    "clf__C": 5,
+    "tfidf__min_df": 2,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ],
+    "tfidf__sublinear_tf": true
+  },
+  "f1_cv": 0.9351,
+  "accuracy": 0.9446,
+  "precision_macro": 0.9443,
+  "recall_macro": 0.9453,
+  "f1_macro": 0.9447,
+  "labels": [
+    "ekonomi",
+    "hiburan",
+    "internasional",
+    "nasional",
+    "olahraga",
+    "teknologi"
+  ],
+  "n_latih": 7003,
+  "n_uji": 1751,
+  "input": "text_final (judul + isi, stopword removal + stemming)",
+  "dibuat": "2026-12-12 22:22"
+}
