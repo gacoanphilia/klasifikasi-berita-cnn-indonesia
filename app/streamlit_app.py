@@ -31,6 +31,7 @@ MODEL_PATH = ROOT / "models" / "model_final.joblib"
 META_PATH = ROOT / "models" / "model_meta.json"
 RES = ROOT / "reports" / "results"
 DATA_CLEAN = ROOT / "data" / "processed" / "news_clean.csv"
+EDA_SUMMARY = ROOT / "data" / "summary" / "eda_summary.json"  # dipakai bila dataset lengkap tidak ada
 APP = Path(__file__).resolve().parent
 
 st.set_page_config(page_title="Klasifikasi berita CNN Indonesia", page_icon=":material/newspaper:",
@@ -78,6 +79,27 @@ def load_model():
 @st.cache_data
 def load_csv(path: Path, **kw):
     return pd.read_csv(path, **kw) if path.exists() else None
+
+
+@st.cache_data
+def load_eda():
+    """Bahan tab Eksplorasi: dari dataset lengkap bila ada, kalau tidak dari ringkasan
+    (src/build_eda_summary.py), supaya versi online yang tanpa teks artikel tetap terisi."""
+    data = load_csv(DATA_CLEAN)
+    if data is not None:
+        data = data.fillna("")
+        kata = {k: dict(Counter(w for t in g["text_final"] for w in t.split()))
+                for k, g in data.groupby("kategori")}
+        contoh = {k: g[["tanggal", "judul", "url"]].head(20) for k, g in data.groupby("kategori")}
+        return {"jumlah_berita": len(data),
+                "rata_token": data["text_final"].str.split().str.len().mean(),
+                "distribusi": data["kategori"].value_counts().to_dict(),
+                "kata": kata, "contoh": contoh}
+    if EDA_SUMMARY.exists():
+        eda = json.loads(EDA_SUMMARY.read_text(encoding="utf-8"))
+        eda["contoh"] = {k: pd.DataFrame(v) for k, v in eda["contoh"].items()}
+        return eda
+    return None
 
 
 model, meta = load_model()
@@ -352,23 +374,23 @@ with tab_eval:
 
 # ================================================================== EDA
 with tab_eda:
-    data = load_csv(DATA_CLEAN)
-    if data is None:
+    eda = load_eda()
+    if eda is None:
         st.info("Data hasil preprocessing belum ada. Jalankan notebook 03 terlebih dahulu.")
     else:
-        data = data.fillna("")
         c1, c2, c3 = st.columns(3)
-        c1.metric("Jumlah berita", ribu(len(data)))
-        c2.metric("Jumlah kategori", data["kategori"].nunique())
-        c3.metric("Rata-rata token per berita", f"{data['text_final'].str.split().str.len().mean():.0f}")
+        c1.metric("Jumlah berita", ribu(eda["jumlah_berita"]))
+        c2.metric("Jumlah kategori", len(eda["distribusi"]))
+        c3.metric("Rata-rata token per berita", f"{eda['rata_token']:.0f}")
 
         st.subheader("Berita per kategori")
-        dist = data["kategori"].value_counts().rename_axis("kategori").reset_index(name="jumlah")
+        dist = (pd.Series(eda["distribusi"]).sort_values(ascending=False)
+                .rename_axis("kategori").reset_index(name="jumlah"))
         st.altair_chart(bar_h(dist, "jumlah", "kategori", fmt="d"), width="stretch")
 
         st.subheader("Kata terbanyak")
-        kat = st.selectbox("Kategori", sorted(data["kategori"].unique()))
-        cnt = Counter(w for t in data.loc[data["kategori"] == kat, "text_final"] for w in t.split())
+        kat = st.selectbox("Kategori", sorted(eda["distribusi"]))
+        cnt = Counter(eda["kata"][kat])
         top = pd.DataFrame(cnt.most_common(20), columns=["kata", "frekuensi"])
         try:
             from matplotlib.colors import LinearSegmentedColormap
@@ -389,8 +411,7 @@ with tab_eda:
             st.altair_chart(bar_h(top, "frekuensi", "kata", fmt="d"), width="stretch")
 
         with st.expander("Contoh berita"):
-            st.dataframe(data.loc[data["kategori"] == kat, ["tanggal", "judul", "url"]].head(20),
-                         width="stretch", hide_index=True)
+            st.dataframe(eda["contoh"][kat], width="stretch", hide_index=True)
 
 # ================================================================== TENTANG
 with tab_about:

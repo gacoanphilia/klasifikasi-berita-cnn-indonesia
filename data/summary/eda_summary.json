@@ -1,0 +1,1240 @@
+{
+ "jumlah_berita": 8754,
+ "rata_token": 242.9726981951108,
+ "distribusi": {
+  "ekonomi": 1539,
+  "olahraga": 1523,
+  "nasional": 1516,
+  "hiburan": 1501,
+  "teknologi": 1416,
+  "internasional": 1259
+ },
+ "kata": {
+  "ekonomi": {
+   "rp": 3322,
+   "indonesia": 3115,
+   "usaha": 2774,
+   "harga": 2631,
+   "perintah": 2453,
+   "persen": 2336,
+   "kerja": 2030,
+   "besar": 2017,
+   "bank": 1964,
+   "menteri": 1793,
+   "kuat": 1722,
+   "masyarakat": 1694,
+   "ekonomi": 1682,
+   "tingkat": 1661,
+   "satu": 1549,
+   "jalan": 1537,
+   "uang": 1511,
+   "nilai": 1464,
+   "negara": 1421,
+   "butuh": 1329,
+   "milik": 1327,
+   "per": 1323,
+   "beri": 1261,
+   "tetap": 1260,
+   "program": 1256,
+   "jumlah": 1226,
+   "nasional": 1220,
+   "dukung": 1209,
+   "juta": 1201,
+   "kembang": 1197,
+   "pasar": 1170,
+   "masuk": 1136,
+   "layan": 1120,
+   "bagai": 1119,
+   "langsung": 1111,
+   "seluruh": 1108,
+   "terus": 1092,
+   "baru": 1090,
+   "diskon": 1071,
+   "capai": 1063,
+   "utama": 1055,
+   "jakarta": 1055,
+   "energi": 1053,
+   "tengah": 1030,
+   "tumbuh": 990,
+   "baik": 987,
+   "hasil": 987,
+   "triliun": 986,
+   "naik": 986,
+   "ribu": 985,
+   "transmart": 982,
+   "lama": 950,
+   "produk": 926,
+   "bangun": 920,
+   "pt": 907,
+   "industri": 889,
+   "manfaat": 881,
+   "banyak": 835,
+   "sektor": 831,
+   "biaya": 829,
+   "pertamina": 827,
+   "terima": 826,
+   "buka": 823,
+   "rupa": 808,
+   "jaga": 801,
+   "salah": 782,
+   "kelola": 777,
+   "daya": 772,
+   "proses": 761,
+   "minyak": 746,
+   "bijak": 740,
+   "hadir": 737,
+   "tegas": 731,
+   "dampak": 716,
+   "presiden": 715,
+   "mega": 711,
+   "purbaya": 707,
+   "wilayah": 705,
+   "waktu": 703,
+   "kondisi": 702,
+   "turut": 699,
+   "daerah": 696,
+   "atas": 695,
+   "kalau": 693,
+   "pangan": 691,
+   "listrik": 690,
+   "allo": 687,
+   "produksi": 682,
+   "sedia": 679,
+   "dorong": 674,
+   "kait": 674,
+   "catat": 671,
+   "atur": 670,
+   "akhir": 670,
+   "langkah": 667,
+   "penuh": 661,
+   "prabowo": 658,
+   "bantu": 652,
+   "siap": 642,
+   "penting": 639
+  },
+  "hiburan": {
+   "film": 5564,
+   "orang": 2625,
+   "tayang": 2116,
+   "anak": 1729,
+   "satu": 1593,
+   "baru": 1573,
+   "akhir": 1492,
+   "jalan": 1399,
+   "buat": 1379,
+   "bioskop": 1353,
+   "tonton": 1310,
+   "diri": 1250,
+   "indonesia": 1225,
+   "besar": 1172,
+   "lama": 1167,
+   "hidup": 1136,
+   "milik": 1115,
+   "tampil": 1108,
+   "aku": 1101,
+   "atas": 1101,
+   "juta": 1099,
+   "rupa": 1095,
+   "cerita": 1075,
+   "temu": 1061,
+   "kemudian": 1031,
+   "dunia": 1016,
+   "pertama": 1015,
+   "tulis": 1008,
+   "nama": 1005,
+   "beri": 976,
+   "benar": 967,
+   "lagu": 952,
+   "bintang": 945,
+   "salah": 936,
+   "masuk": 932,
+   "hasil": 916,
+   "kerja": 915,
+   "sangat": 910,
+   "keluarga": 906,
+   "us": 903,
+   "langsung": 892,
+   "rumah": 874,
+   "kisah": 868,
+   "tv": 865,
+   "pihak": 861,
+   "ikut": 856,
+   "banyak": 843,
+   "baik": 833,
+   "trans": 819,
+   "tahu": 796,
+   "bawa": 792,
+   "jakarta": 781,
+   "sempat": 776,
+   "waktu": 772,
+   "hadir": 768,
+   "lihat": 758,
+   "drama": 758,
+   "utama": 753,
+   "rasa": 749,
+   "sutradara": 738,
+   "buah": 726,
+   "beberapa": 722,
+   "konser": 722,
+   "tiga": 716,
+   "tinggal": 714,
+   "masa": 710,
+   "sejak": 710,
+   "berita": 708,
+   "karakter": 692,
+   "rilis": 690,
+   "tengah": 688,
+   "awal": 687,
+   "putus": 678,
+   "peran": 678,
+   "kenal": 671,
+   "meski": 666,
+   "semua": 665,
+   "hubung": 662,
+   "resmi": 657,
+   "sinopsis": 646,
+   "jumlah": 642,
+   "pekan": 634,
+   "tetap": 621,
+   "korea": 613,
+   "bagai": 611,
+   "terima": 608,
+   "malam": 608,
+   "bukan": 605,
+   "sang": 601,
+   "acara": 598,
+   "tempat": 593,
+   "media": 591,
+   "usaha": 583,
+   "lapor": 571,
+   "panjang": 569,
+   "pernah": 568,
+   "nilai": 565,
+   "kuat": 564,
+   "hukum": 563,
+   "gemar": 562
+  },
+  "internasional": {
+   "iran": 4055,
+   "as": 3287,
+   "negara": 2764,
+   "israel": 2756,
+   "serang": 2053,
+   "trump": 2000,
+   "orang": 1604,
+   "militer": 1403,
+   "perintah": 1398,
+   "menteri": 1355,
+   "amerika": 1310,
+   "perang": 1274,
+   "presiden": 1245,
+   "besar": 1236,
+   "serikat": 1176,
+   "lapor": 1137,
+   "tengah": 1055,
+   "satu": 1035,
+   "jumlah": 1018,
+   "lama": 997,
+   "kapal": 977,
+   "akhir": 955,
+   "warga": 945,
+   "indonesia": 945,
+   "wilayah": 944,
+   "senjata": 932,
+   "masuk": 930,
+   "kutip": 905,
+   "aman": 880,
+   "tahan": 864,
+   "milik": 858,
+   "pimpin": 840,
+   "baru": 797,
+   "rusia": 773,
+   "rupa": 772,
+   "luar": 761,
+   "negeri": 758,
+   "beberapa": 739,
+   "langsung": 737,
+   "temu": 729,
+   "atas": 710,
+   "jabat": 680,
+   "tingkat": 675,
+   "kerja": 674,
+   "pihak": 655,
+   "beri": 651,
+   "jalan": 641,
+   "tuju": 637,
+   "sejak": 636,
+   "kait": 632,
+   "pasu": 629,
+   "china": 629,
+   "salah": 597,
+   "tegas": 595,
+   "tewas": 594,
+   "netanyahu": 576,
+   "tempat": 573,
+   "terus": 569,
+   "tetap": 568,
+   "sangat": 567,
+   "palestina": 566,
+   "dukung": 565,
+   "media": 562,
+   "mungkin": 555,
+   "selat": 549,
+   "kuat": 548,
+   "operasi": 541,
+   "buah": 539,
+   "upaya": 529,
+   "diri": 527,
+   "arab": 524,
+   "banyak": 523,
+   "partai": 521,
+   "dunia": 521,
+   "sepakat": 520,
+   "kota": 518,
+   "waktu": 516,
+   "hukum": 515,
+   "internasional": 513,
+   "tinggi": 513,
+   "bicara": 506,
+   "gaza": 505,
+   "nilai": 498,
+   "timur": 497,
+   "utama": 495,
+   "nuklir": 495,
+   "ancam": 489,
+   "rudal": 484,
+   "seluruh": 480,
+   "udara": 478,
+   "hubung": 475,
+   "kawasan": 471,
+   "minta": 462,
+   "anggota": 461,
+   "kena": 460,
+   "batas": 460,
+   "hormuz": 459,
+   "tindak": 458,
+   "buat": 457,
+   "lebanon": 449
+  },
+  "nasional": {
+   "orang": 1751,
+   "jalan": 1723,
+   "duga": 1656,
+   "korban": 1656,
+   "pihak": 1507,
+   "satu": 1485,
+   "jakarta": 1455,
+   "rumah": 1376,
+   "perintah": 1358,
+   "masyarakat": 1329,
+   "jumlah": 1316,
+   "kait": 1266,
+   "hukum": 1198,
+   "proses": 1196,
+   "tetap": 1181,
+   "kasus": 1166,
+   "menteri": 1119,
+   "lapor": 1087,
+   "temu": 1086,
+   "rp": 1081,
+   "indonesia": 1053,
+   "sangka": 1046,
+   "warga": 1042,
+   "kpk": 1032,
+   "kepala": 1029,
+   "kabupaten": 1003,
+   "kemudian": 991,
+   "daerah": 976,
+   "negara": 964,
+   "hasil": 955,
+   "tindak": 945,
+   "masuk": 943,
+   "polisi": 934,
+   "periksa": 934,
+   "milik": 920,
+   "rupa": 918,
+   "terang": 914,
+   "terima": 897,
+   "langsung": 888,
+   "beri": 888,
+   "minta": 885,
+   "tugas": 877,
+   "uang": 867,
+   "pidana": 860,
+   "tangan": 850,
+   "undang": 837,
+   "seluruh": 834,
+   "banyak": 831,
+   "atas": 825,
+   "bakar": 814,
+   "besar": 808,
+   "dasar": 803,
+   "wilayah": 801,
+   "kerja": 800,
+   "tengah": 799,
+   "lokasi": 794,
+   "presiden": 793,
+   "lama": 787,
+   "aman": 760,
+   "kota": 744,
+   "tiga": 731,
+   "terus": 731,
+   "anak": 727,
+   "baik": 712,
+   "bangun": 706,
+   "pasal": 706,
+   "kondisi": 703,
+   "tegas": 700,
+   "prabowo": 695,
+   "air": 694,
+   "bukti": 683,
+   "nilai": 680,
+   "diri": 672,
+   "tim": 664,
+   "dampak": 660,
+   "korupsi": 660,
+   "salah": 653,
+   "jawa": 652,
+   "tinggal": 628,
+   "polri": 626,
+   "turut": 625,
+   "kuat": 623,
+   "putus": 622,
+   "haji": 620,
+   "ketua": 612,
+   "tahan": 610,
+   "jabat": 608,
+   "tni": 607,
+   "baru": 607,
+   "buat": 602,
+   "tingkat": 600,
+   "tinggi": 594,
+   "perkara": 588,
+   "bantu": 582,
+   "timur": 582,
+   "barang": 579,
+   "lihat": 575,
+   "wakil": 571,
+   "informasi": 571,
+   "pusat": 563
+  },
+  "olahraga": {
+   "indonesia": 4419,
+   "main": 4127,
+   "tanding": 2148,
+   "tim": 2121,
+   "menang": 2023,
+   "gol": 1917,
+   "laga": 1908,
+   "piala": 1765,
+   "poin": 1712,
+   "timnas": 1706,
+   "hasil": 1647,
+   "menit": 1646,
+   "pertama": 1536,
+   "akhir": 1535,
+   "latih": 1475,
+   "lawan": 1417,
+   "tiga": 1409,
+   "babak": 1367,
+   "unggul": 1337,
+   "buat": 1295,
+   "kalah": 1246,
+   "dunia": 1230,
+   "satu": 1174,
+   "atas": 1159,
+   "baik": 1158,
+   "langsung": 1140,
+   "posisi": 1130,
+   "juara": 1077,
+   "besar": 995,
+   "bola": 980,
+   "tampil": 949,
+   "persib": 940,
+   "skor": 937,
+   "final": 928,
+   "balap": 921,
+   "empat": 890,
+   "grup": 873,
+   "jalan": 831,
+   "raih": 828,
+   "vs": 814,
+   "sempat": 807,
+   "tahan": 800,
+   "usai": 799,
+   "fifa": 774,
+   "stadion": 755,
+   "thailand": 753,
+   "malaysia": 740,
+   "league": 727,
+   "beri": 726,
+   "hadap": 723,
+   "marquez": 721,
+   "cetak": 713,
+   "baru": 703,
+   "united": 696,
+   "awal": 672,
+   "ikut": 657,
+   "gawang": 654,
+   "persija": 649,
+   "gelar": 643,
+   "musim": 640,
+   "lolos": 626,
+   "kemudian": 619,
+   "asia": 599,
+   "peringkat": 599,
+   "lewat": 596,
+   "klasemen": 594,
+   "serang": 594,
+   "mampu": 594,
+   "motogp": 593,
+   "liga": 592,
+   "putri": 585,
+   "peluang": 585,
+   "vietnam": 582,
+   "milik": 572,
+   "banyak": 558,
+   "sangat": 557,
+   "klub": 548,
+   "tetap": 544,
+   "jakarta": 542,
+   "diri": 534,
+   "cup": 533,
+   "fc": 532,
+   "waktu": 523,
+   "sepak": 521,
+   "masuk": 521,
+   "aff": 476,
+   "salah": 474,
+   "lima": 473,
+   "terus": 473,
+   "lama": 471,
+   "tinggal": 469,
+   "putra": 464,
+   "depan": 464,
+   "semifinal": 464,
+   "siap": 459,
+   "meski": 459,
+   "tempat": 455,
+   "asal": 455,
+   "super": 451,
+   "utama": 447
+  },
+  "teknologi": {
+   "wilayah": 2505,
+   "ai": 2427,
+   "indonesia": 2305,
+   "hujan": 2087,
+   "baru": 2071,
+   "besar": 1880,
+   "potensi": 1558,
+   "tingkat": 1546,
+   "milik": 1528,
+   "satu": 1493,
+   "jumlah": 1481,
+   "bmkg": 1461,
+   "data": 1453,
+   "buat": 1441,
+   "usaha": 1389,
+   "fitur": 1318,
+   "sistem": 1252,
+   "perangkat": 1221,
+   "hasil": 1218,
+   "teknologi": 1211,
+   "masuk": 1193,
+   "bulan": 1192,
+   "lama": 1181,
+   "barat": 1127,
+   "beberapa": 1105,
+   "rupa": 1104,
+   "digital": 1087,
+   "persen": 1078,
+   "beri": 1074,
+   "tinggi": 1070,
+   "kondisi": 1067,
+   "tengah": 1056,
+   "sangat": 1048,
+   "aman": 1033,
+   "air": 1032,
+   "orang": 1028,
+   "temu": 1027,
+   "mungkin": 1026,
+   "anak": 1003,
+   "aplikasi": 1002,
+   "dukung": 978,
+   "perintah": 965,
+   "kembang": 961,
+   "utama": 939,
+   "tetap": 928,
+   "salah": 920,
+   "banyak": 919,
+   "kerja": 915,
+   "selatan": 914,
+   "utara": 894,
+   "platform": 891,
+   "model": 871,
+   "jalan": 846,
+   "waktu": 838,
+   "cepat": 835,
+   "langsung": 832,
+   "juta": 830,
+   "lapor": 825,
+   "kuat": 820,
+   "ikut": 819,
+   "musim": 819,
+   "akhir": 800,
+   "atur": 797,
+   "awal": 796,
+   "harga": 782,
+   "lihat": 775,
+   "meski": 767,
+   "perlu": 766,
+   "jawa": 759,
+   "nilai": 759,
+   "tunjuk": 758,
+   "dasar": 754,
+   "pro": 753,
+   "layan": 752,
+   "teliti": 746,
+   "laut": 731,
+   "masyarakat": 726,
+   "prediksi": 718,
+   "timur": 718,
+   "mampu": 715,
+   "dampak": 715,
+   "atas": 715,
+   "apple": 714,
+   "iphone": 711,
+   "aktivitas": 711,
+   "jakarta": 708,
+   "turut": 704,
+   "papua": 694,
+   "negara": 694,
+   "ponsel": 691,
+   "ubah": 689,
+   "google": 688,
+   "lebat": 687,
+   "alami": 687,
+   "bentuk": 687,
+   "seluruh": 681,
+   "panjang": 676,
+   "akses": 675,
+   "depan": 674,
+   "pertama": 674
+  }
+ },
+ "contoh": {
+  "ekonomi": [
+   {
+    "tanggal": "2026/01/03 18:00:45",
+    "judul": "Bersiap, Transmart Full Day Sale Bagi Diskon Gede 50% + 20% Awal Tahun",
+    "url": "https://www.cnnindonesia.com/ekonomi/20251223175214-97-1310059/bersiap-transmart-full-day-sale-bagi-diskon-gede-50-20-awal-tahun"
+   },
+   {
+    "tanggal": "2026/01/03 19:45:05",
+    "judul": "Panci hingga Teflon Diskon 50% + 20% di Transmart Full Day Sale",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102123132-97-1312822/panci-hingga-teflon-diskon-50-20-di-transmart-full-day-sale"
+   },
+   {
+    "tanggal": "2026/01/03 15:32:21",
+    "judul": "Aturan Baru MA: BO Perusahaan Bisa Kena Tanggung Jawab Pidana Pajak",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260103135927-532-1313138/aturan-baru-ma-bo-perusahaan-bisa-kena-tanggung-jawab-pidana-pajak"
+   },
+   {
+    "tanggal": "2026/01/03 21:20:20",
+    "judul": "Jangan Lupa ke Transmart Full Day Sale Besok, Diskon Gede Menanti",
+    "url": "https://www.cnnindonesia.com/ekonomi/20251223142233-97-1309944/jangan-lupa-ke-transmart-full-day-sale-besok-diskon-gede-menanti"
+   },
+   {
+    "tanggal": "2026/01/03 21:33:07",
+    "judul": "Kilang Minyak Venezuela Aman dari Serangan AS, Pelabuhan Ekspor Hancur",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260103200323-85-1313261/kilang-minyak-venezuela-aman-dari-serangan-as-pelabuhan-ekspor-hancur"
+   },
+   {
+    "tanggal": "2026/01/01 19:01:14",
+    "judul": "Rosan Bidik Dana CSR BUMN Rp1 T untuk Bangun Hunian Korban Bencana",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260101184151-92-1312665/rosan-bidik-dana-csr-bumn-rp1-t-untuk-bangun-hunian-korban-bencana"
+   },
+   {
+    "tanggal": "2026/01/01 15:30:28",
+    "judul": "Curhat Pedagang Kembang Api: Pembeli Sepi, Tak Seramai Tahun Lalu",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260101143731-92-1312604/curhat-pedagang-kembang-api-pembeli-sepi-tak-seramai-tahun-lalu"
+   },
+   {
+    "tanggal": "2026/01/01 20:36:42",
+    "judul": "AHY Minta Kementerian PKP Percepat Bangun Rumah Buat Korban Bencana",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260101201922-92-1312676/ahy-minta-kementerian-pkp-percepat-bangun-rumah-buat-korban-bencana"
+   },
+   {
+    "tanggal": "2026/01/01 20:04:45",
+    "judul": "Kemenhub Siapkan 197 Trayek Kapal Perintis hingga Bersubsidi pada 2026",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260101194628-92-1312672/kemenhub-siapkan-197-trayek-kapal-perintis-hingga-bersubsidi-pada-2026"
+   },
+   {
+    "tanggal": "2026/01/01 17:38:36",
+    "judul": "Tutup 2025, Dirut BSI Pimpin Doa Akhir Tahun dari Aceh",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260101171526-625-1312643/tutup-2025-dirut-bsi-pimpin-doa-akhir-tahun-dari-aceh"
+   },
+   {
+    "tanggal": "2026/01/02 21:03:24",
+    "judul": "Trump Batal Getok Tarif 107 Persen untuk Pasta Asal Italia",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102175202-92-1312955/trump-batal-getok-tarif-107-persen-untuk-pasta-asal-italia"
+   },
+   {
+    "tanggal": "2026/01/02 18:12:43",
+    "judul": "KFC dan Pizza Hut Merger di India, Transaksi Diramal Tembus Rp15,6 T",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102173806-92-1312952/kfc-dan-pizza-hut-merger-di-india-transaksi-diramal-tembus-rp156-t"
+   },
+   {
+    "tanggal": "2026/01/02 21:20:29",
+    "judul": "ESDM Beber Alasan Bea Keluar Batu Bara Batal Berlaku 1 Januari",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102183024-85-1312979/esdm-beber-alasan-bea-keluar-batu-bara-batal-berlaku-1-januari"
+   },
+   {
+    "tanggal": "2026/01/02 17:52:18",
+    "judul": "Alasan Purbaya Tarik Lagi Rp75 T Dana Nganggur Pemerintah dari Bank",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102171514-532-1312928/alasan-purbaya-tarik-lagi-rp75-t-dana-nganggur-pemerintah-dari-bank"
+   },
+   {
+    "tanggal": "2026/01/02 20:37:46",
+    "judul": "PTPN Group Terlibat Aktif dalam Pembangunan Huntara di Aceh Tamiang",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102203423-92-1313000/ptpn-group-terlibat-aktif-dalam-pembangunan-huntara-di-aceh-tamiang"
+   },
+   {
+    "tanggal": "2026/01/04 14:30:05",
+    "judul": "Hari Ini Transmart Full Day Sale, Sepeda Listrik Diskon Jutaan Rupiah",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102111419-97-1312791/hari-ini-transmart-full-day-sale-sepeda-listrik-diskon-jutaan-rupiah"
+   },
+   {
+    "tanggal": "2026/01/04 10:45:50",
+    "judul": "Belanja Bulanan di Transmart Full Day Sale, Ada Diskon hingga 20%",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102122116-97-1312816/belanja-bulanan-di-transmart-full-day-sale-ada-diskon-hingga-20"
+   },
+   {
+    "tanggal": "2026/01/04 15:45:10",
+    "judul": "AC dan Mesin Cuci Diskon Jutaan Rupiah di Transmart Full Day Sale",
+    "url": "https://www.cnnindonesia.com/ekonomi/20251223145454-97-1309964/ac-dan-mesin-cuci-diskon-jutaan-rupiah-di-transmart-full-day-sale"
+   },
+   {
+    "tanggal": "2026/01/04 12:00:45",
+    "judul": "Beli Sekarang, Sepeda Cuma Rp1 Juta di Transmart Full Day Sale",
+    "url": "https://www.cnnindonesia.com/ekonomi/20260102112129-97-1312793/beli-sekarang-sepeda-cuma-rp1-juta-di-transmart-full-day-sale"
+   },
+   {
+    "tanggal": "2026/01/04 13:15:45",
+    "judul": "Upgrade yang Lama, Smart TV dan Kulkas Turun Harga di Transmart",
+    "url": "https://www.cnnindonesia.com/ekonomi/20251223150516-97-1309968/upgrade-yang-lama-smart-tv-dan-kulkas-turun-harga-di-transmart"
+   }
+  ],
+  "hiburan": [
+   {
+    "tanggal": "2026/01/02 21:00:13",
+    "judul": "Avatar 3 Dulang Penonton Kala Libur Tahun Baru 2026",
+    "url": "https://www.cnnindonesia.com/hiburan/20260102165024-220-1312912/avatar-3-dulang-penonton-kala-libur-tahun-baru-2026"
+   },
+   {
+    "tanggal": "2026/01/02 23:30:30",
+    "judul": "JLo Balas Komen Julid Soal Selalu Tampil 'Telanjang'",
+    "url": "https://www.cnnindonesia.com/hiburan/20260102183542-234-1312980/jlo-balas-komen-julid-soal-selalu-tampil-telanjang"
+   },
+   {
+    "tanggal": "2026/01/02 16:00:26",
+    "judul": "Safa Marwah Tak Takut Bila Dipanggil KPK Terkait Ridwan Kamil",
+    "url": "https://www.cnnindonesia.com/hiburan/20260102151126-234-1312870/safa-marwah-tak-takut-bila-dipanggil-kpk-terkait-ridwan-kamil"
+   },
+   {
+    "tanggal": "2026/01/02 17:40:47",
+    "judul": "Agak Laen 2 Resmi Jadi Film Indonesia Terlaris Sepanjang Masa",
+    "url": "https://www.cnnindonesia.com/hiburan/20260102173724-220-1312951/agak-laen-2-resmi-jadi-film-indonesia-terlaris-sepanjang-masa"
+   },
+   {
+    "tanggal": "2026/01/02 17:05:37",
+    "judul": "5 Rekomendasi Film Akhir Pekan, The Housemaid dan Dusun Mayit",
+    "url": "https://www.cnnindonesia.com/hiburan/20251226181142-220-1310937/5-rekomendasi-film-akhir-pekan-the-housemaid-dan-dusun-mayit"
+   },
+   {
+    "tanggal": "2026/01/01 18:08:02",
+    "judul": "Sinopsis Fate of the Furious, Bioskop Trans TV 1 Januari 2026",
+    "url": "https://www.cnnindonesia.com/hiburan/20251220002125-220-1308864/sinopsis-fate-of-the-furious-bioskop-trans-tv-1-januari-2026"
+   },
+   {
+    "tanggal": "2026/01/01 20:50:00",
+    "judul": "Celine Dion Kirim Pesan Tahun Baru ke Fans: Tetap Jaga Aku di Hatimu",
+    "url": "https://www.cnnindonesia.com/hiburan/20260101155212-234-1312618/celine-dion-kirim-pesan-tahun-baru-ke-fans-tetap-jaga-aku-di-hatimu"
+   },
+   {
+    "tanggal": "2026/01/01 04:00:13",
+    "judul": "Dakota Johnson Kencan dengan Musisi Bernama Role Model",
+    "url": "https://www.cnnindonesia.com/hiburan/20251231163244-234-1312362/dakota-johnson-kencan-dengan-musisi-bernama-role-model"
+   },
+   {
+    "tanggal": "2026/01/01 06:40:11",
+    "judul": "15 Rekomendasi Film Hollywood Baru Tayang 2026",
+    "url": "https://www.cnnindonesia.com/hiburan/20251222122802-220-1309480/15-rekomendasi-film-hollywood-baru-tayang-2026"
+   },
+   {
+    "tanggal": "2026/01/03 13:45:08",
+    "judul": "15 Rekomendasi Film Baru Paling Dinantikan Tayang 2026",
+    "url": "https://www.cnnindonesia.com/hiburan/20251230104719-220-1311809/15-rekomendasi-film-baru-paling-dinantikan-tayang-2026"
+   },
+   {
+    "tanggal": "2026/01/03 03:30:13",
+    "judul": "Ini Kata George Clooney Soal Saga Baru Ocean's, Fourteen",
+    "url": "https://www.cnnindonesia.com/hiburan/20260102185411-220-1312983/ini-kata-george-clooney-soal-saga-baru-oceans-fourteen"
+   },
+   {
+    "tanggal": "2026/01/03 18:00:32",
+    "judul": "Sinopsis Journey to the Center of the Earth Bioskop Trans TV 3 Januari",
+    "url": "https://www.cnnindonesia.com/hiburan/20251219204300-220-1308841/sinopsis-journey-to-the-center-of-the-earth-bioskop-trans-tv-3-januari"
+   },
+   {
+    "tanggal": "2026/01/04 19:25:00",
+    "judul": "9 Rekomendasi Film Indonesia Tayang di Bioskop 2026",
+    "url": "https://www.cnnindonesia.com/hiburan/20251230140619-220-1311931/9-rekomendasi-film-indonesia-tayang-di-bioskop-2026"
+   },
+   {
+    "tanggal": "2026/01/04 23:00:11",
+    "judul": "Kreator Respons Hujatan Fans Soal Pengakuan Will di Stranger Things 5",
+    "url": "https://www.cnnindonesia.com/hiburan/20260103232451-220-1313281/kreator-respons-hujatan-fans-soal-pengakuan-will-di-stranger-things-5"
+   },
+   {
+    "tanggal": "2026/01/04 18:00:08",
+    "judul": "Sinopsis Greenland, Bioskop Trans TV 4 Januari 2026",
+    "url": "https://www.cnnindonesia.com/hiburan/20251219204022-220-1308840/sinopsis-greenland-bioskop-trans-tv-4-januari-2026"
+   },
+   {
+    "tanggal": "2026/01/04 17:20:34",
+    "judul": "Istri Fiersa Besari Ditabrak Mobil dari Belakang, Begini Kronologinya",
+    "url": "https://www.cnnindonesia.com/hiburan/20260104171617-234-1313428/istri-fiersa-besari-ditabrak-mobil-dari-belakang-begini-kronologinya"
+   },
+   {
+    "tanggal": "2026/01/04 16:45:02",
+    "judul": "Segudang Tugas Film Indonesia selepas Agak Laen 2 dan Jumbo Sukses",
+    "url": "https://www.cnnindonesia.com/hiburan/20260103215616-220-1313273/segudang-tugas-film-indonesia-selepas-agak-laen-2-dan-jumbo-sukses"
+   },
+   {
+    "tanggal": "2026/01/05 21:00:21",
+    "judul": "Avatar: Fire and Ash Kokoh Mulai 2026 di Puncak Box Office",
+    "url": "https://www.cnnindonesia.com/hiburan/20260105093130-220-1313542/avatar-fire-and-ash-kokoh-mulai-2026-di-puncak-box-office"
+   },
+   {
+    "tanggal": "2026/01/05 19:30:19",
+    "judul": "Siap-siap ARMY, Jadwal Tur Konser BTS Diumumkan 14 Januari",
+    "url": "https://www.cnnindonesia.com/hiburan/20260105143424-227-1313699/siap-siap-army-jadwal-tur-konser-bts-diumumkan-14-januari"
+   },
+   {
+    "tanggal": "2026/01/05 18:40:18",
+    "judul": "Sinopsis White House Down, Bioskop Trans TV 5 Januari 2026",
+    "url": "https://www.cnnindonesia.com/hiburan/20260104190143-220-1313461/sinopsis-white-house-down-bioskop-trans-tv-5-januari-2026"
+   }
+  ],
+  "internasional": [
+   {
+    "tanggal": "2026/01/01 16:30:00",
+    "judul": "Trump-Netanyahu Makin Lengket, Pesta Bareng Malam Tahun Baru di AS",
+    "url": "https://www.cnnindonesia.com/internasional/20260101153139-134-1312617/trump-netanyahu-makin-lengket-pesta-bareng-malam-tahun-baru-di-as"
+   },
+   {
+    "tanggal": "2026/01/01 21:45:10",
+    "judul": "Zelensky Klaim Kesepakatan Akhiri Perang Tinggal 10 Persen Lagi",
+    "url": "https://www.cnnindonesia.com/internasional/20260101094254-134-1312503/zelensky-klaim-kesepakatan-akhiri-perang-tinggal-10-persen-lagi"
+   },
+   {
+    "tanggal": "2026/01/01 23:45:17",
+    "judul": "Trump Hina George Clooney setelah Jadi WN Prancis",
+    "url": "https://www.cnnindonesia.com/internasional/20260101081120-134-1312478/trump-hina-george-clooney-setelah-jadi-wn-prancis"
+   },
+   {
+    "tanggal": "2026/01/01 22:15:52",
+    "judul": "Dubes Spanyol Minta Basarnas Lanjutkan Pencarian Pelatih Valencia",
+    "url": "https://www.cnnindonesia.com/internasional/20260101213723-106-1312682/dubes-spanyol-minta-basarnas-lanjutkan-pencarian-pelatih-valencia"
+   },
+   {
+    "tanggal": "2026/01/01 22:54:32",
+    "judul": "2 Orang Dilaporkan Tewas dalam Bentrokan Demo di Iran",
+    "url": "https://www.cnnindonesia.com/internasional/20260101223910-120-1312685/2-orang-dilaporkan-tewas-dalam-bentrokan-demo-di-iran"
+   },
+   {
+    "tanggal": "2026/01/02 16:00:00",
+    "judul": "Sering Antre, PM Jepang Bikin Petisi Toilet Perempuan DPR Ditambah",
+    "url": "https://www.cnnindonesia.com/internasional/20260102153143-113-1312876/sering-antre-pm-jepang-bikin-petisi-toilet-perempuan-dpr-ditambah"
+   },
+   {
+    "tanggal": "2026/01/02 21:10:00",
+    "judul": "Vietnam Perketat Sanksi dan Denda Bagi Perokok sampai Pemakai Vape",
+    "url": "https://www.cnnindonesia.com/internasional/20260102174148-106-1312953/vietnam-perketat-sanksi-dan-denda-bagi-perokok-sampai-pemakai-vape"
+   },
+   {
+    "tanggal": "2026/01/02 15:50:00",
+    "judul": "Sinyal Penerus Sang Ayah, Putri Kim Jong Un Perdana Tengok Makam Buyut",
+    "url": "https://www.cnnindonesia.com/internasional/20260102114129-113-1312807/sinyal-penerus-sang-ayah-putri-kim-jong-un-perdana-tengok-makam-buyut"
+   },
+   {
+    "tanggal": "2026/01/02 17:15:00",
+    "judul": "Setengah Juta Warga Turki Buka Tahun 2026 dengan Demo Bela Palestina",
+    "url": "https://www.cnnindonesia.com/internasional/20260102162905-134-1312903/setengah-juta-warga-turki-buka-tahun-2026-dengan-demo-bela-palestina"
+   },
+   {
+    "tanggal": "2026/01/02 16:35:46",
+    "judul": "Venezuela Tangkap 5 Warga AS saat Rezim Maduro Terus Diusik Trump",
+    "url": "https://www.cnnindonesia.com/internasional/20260102160809-134-1312898/venezuela-tangkap-5-warga-as-saat-rezim-maduro-terus-diusik-trump"
+   },
+   {
+    "tanggal": "2026/01/03 21:58:22",
+    "judul": "Trump Saksikan Langsung Penangkapan Maduro: Seperti Nonton Acara TV",
+    "url": "https://www.cnnindonesia.com/internasional/20260103214218-134-1313272/trump-saksikan-langsung-penangkapan-maduro-seperti-nonton-acara-tv"
+   },
+   {
+    "tanggal": "2026/01/03 21:16:21",
+    "judul": "Jaksa Agung AS: Maduro Akan Hadapi Sidang Narkoterorisme di New York",
+    "url": "https://www.cnnindonesia.com/internasional/20260103205221-134-1313268/jaksa-agung-as-maduro-akan-hadapi-sidang-narkoterorisme-di-new-york"
+   },
+   {
+    "tanggal": "2026/01/03 19:25:32",
+    "judul": "Agresi AS ke Venezuela Dinilai Ilegal dan Hancurkan Tatanan Dunia",
+    "url": "https://www.cnnindonesia.com/internasional/20260103184807-120-1313244/agresi-as-ke-venezuela-dinilai-ilegal-dan-hancurkan-tatanan-dunia"
+   },
+   {
+    "tanggal": "2026/01/03 20:25:21",
+    "judul": "Profil Maduro, Pengganti Hugo Chavez yang Trump Tuduh Narkoterorisme",
+    "url": "https://www.cnnindonesia.com/internasional/20260103194416-134-1313259/profil-maduro-pengganti-hugo-chavez-yang-trump-tuduh-narkoterorisme"
+   },
+   {
+    "tanggal": "2026/01/03 21:23:56",
+    "judul": "Maduro dan Istri Diseret dari Kamar Tidur Saat Ditangkap AS",
+    "url": "https://www.cnnindonesia.com/internasional/20260103211209-134-1313269/maduro-dan-istri-diseret-dari-kamar-tidur-saat-ditangkap-as"
+   },
+   {
+    "tanggal": "2026/01/04 21:30:00",
+    "judul": "Mengapa AS Selalu Mau Ikut Campur Urusan Negara Lain? Ini Doktrinnya",
+    "url": "https://www.cnnindonesia.com/internasional/20260104154123-134-1313408/mengapa-as-selalu-mau-ikut-campur-urusan-negara-lain-ini-doktrinnya"
+   },
+   {
+    "tanggal": "2026/01/04 20:25:31",
+    "judul": "Presiden Brasil Kutuk Trump Tangkap Maduro: Dunia Menuju Kekacauan",
+    "url": "https://www.cnnindonesia.com/internasional/20260104200334-134-1313476/presiden-brasil-kutuk-trump-tangkap-maduro-dunia-menuju-kekacauan"
+   },
+   {
+    "tanggal": "2026/01/04 19:35:00",
+    "judul": "Paus Leo XIV Soal AS Tangkap Maduro: Rakyat Venezuela Harus Diutamakan",
+    "url": "https://www.cnnindonesia.com/internasional/20260104191851-134-1313464/paus-leo-xiv-soal-as-tangkap-maduro-rakyat-venezuela-harus-diutamakan"
+   },
+   {
+    "tanggal": "2026/01/04 20:15:00",
+    "judul": "Netanyahu Dukung Trump Tangkap Maduro: Tindakan Kuat dari AS",
+    "url": "https://www.cnnindonesia.com/internasional/20260104200028-134-1313475/netanyahu-dukung-trump-tangkap-maduro-tindakan-kuat-dari-as"
+   },
+   {
+    "tanggal": "2026/01/06 19:15:35",
+    "judul": "Swiss Bekukan Aset Maduro usai Ditangkap Trump",
+    "url": "https://www.cnnindonesia.com/internasional/20260106185853-134-1314269/swiss-bekukan-aset-maduro-usai-ditangkap-trump"
+   }
+  ],
+  "nasional": [
+   {
+    "tanggal": "2026/01/02 21:20:25",
+    "judul": "Polisi Tangkap Terduga Pembunuh Anak Politikus PKS di Cilegon",
+    "url": "https://www.cnnindonesia.com/nasional/20260102211519-12-1313003/polisi-tangkap-terduga-pembunuh-anak-politikus-pks-di-cilegon"
+   },
+   {
+    "tanggal": "2026/01/02 22:25:52",
+    "judul": "Tanggap Darurat Berakhir, Sumut Tetapkan Pemulihan Bencana 3 Bulan",
+    "url": "https://www.cnnindonesia.com/nasional/20260102215327-20-1313007/tanggap-darurat-berakhir-sumut-tetapkan-pemulihan-bencana-3-bulan"
+   },
+   {
+    "tanggal": "2026/01/02 20:43:47",
+    "judul": "Banjir Rendam Sejumlah Wilayah Padang, Ratusan Warga Dievakuasi",
+    "url": "https://www.cnnindonesia.com/nasional/20260102201515-20-1312994/banjir-rendam-sejumlah-wilayah-padang-ratusan-warga-dievakuasi"
+   },
+   {
+    "tanggal": "2026/01/02 22:34:38",
+    "judul": "4 Korban Tertimbun Longsor di Jatinangor Ditemukan Tewas",
+    "url": "https://www.cnnindonesia.com/nasional/20260102222334-20-1313010/4-korban-tertimbun-longsor-di-jatinangor-ditemukan-tewas"
+   },
+   {
+    "tanggal": "2026/01/02 20:31:09",
+    "judul": "Bayi Cedera Saat Persalinan-Ibu Dirawat Maksimal Relawan di RS Tamiang",
+    "url": "https://www.cnnindonesia.com/nasional/20260102202615-20-1312997/bayi-cedera-saat-persalinan-ibu-dirawat-maksimal-relawan-di-rs-tamiang"
+   },
+   {
+    "tanggal": "2026/01/01 19:15:01",
+    "judul": "BNPB Pastikan Pembangunan Jembatan Bailey Gunakan Dana APBN",
+    "url": "https://www.cnnindonesia.com/nasional/20260101140445-20-1312601/bnpb-pastikan-pembangunan-jembatan-bailey-gunakan-dana-apbn"
+   },
+   {
+    "tanggal": "2026/01/01 18:15:40",
+    "judul": "40 Rumah Rusak Diterjang Banjir Bandang di Agam, Warga Ketakutan",
+    "url": "https://www.cnnindonesia.com/nasional/20260101175643-20-1312657/40-rumah-rusak-diterjang-banjir-bandang-di-agam-warga-ketakutan"
+   },
+   {
+    "tanggal": "2026/01/01 22:36:26",
+    "judul": "Tanggul Jebol, Banjir Kembali Terjadi di Aceh Tamiang",
+    "url": "https://www.cnnindonesia.com/nasional/20260101221937-20-1312684/tanggul-jebol-banjir-kembali-terjadi-di-aceh-tamiang"
+   },
+   {
+    "tanggal": "2026/01/01 20:40:40",
+    "judul": "113.398 Wisatawan Padati Ragunan di Libur Awal Tahun Baru 2026",
+    "url": "https://www.cnnindonesia.com/nasional/20260101191423-20-1312667/113398-wisatawan-padati-ragunan-di-libur-awal-tahun-baru-2026"
+   },
+   {
+    "tanggal": "2026/01/03 20:45:20",
+    "judul": "Brimob Awasi Terowongan Manggarai Pascapecah Tawuran di Awal Tahun",
+    "url": "https://www.cnnindonesia.com/nasional/20260103200807-12-1313263/brimob-awasi-terowongan-manggarai-pascapecah-tawuran-di-awal-tahun"
+   },
+   {
+    "tanggal": "2026/01/01 18:20:01",
+    "judul": "BNPB: 23 Kabupaten-Kota di Sumatra Tetapkan Status Transisi Darurat",
+    "url": "https://www.cnnindonesia.com/nasional/20260101171336-20-1312642/bnpb-23-kabupaten-kota-di-sumatra-tetapkan-status-transisi-darurat"
+   },
+   {
+    "tanggal": "2026/01/03 20:55:27",
+    "judul": "Puncak Arus Balik ke Jabotabek Diprediksi Terjadi Besok",
+    "url": "https://www.cnnindonesia.com/nasional/20260103201436-20-1313264/puncak-arus-balik-ke-jabotabek-diprediksi-terjadi-besok"
+   },
+   {
+    "tanggal": "2026/01/03 19:20:56",
+    "judul": "Pimpinan Ponpes Gontor KH Amal Fathullah Zarkasyi Meninggal Dunia",
+    "url": "https://www.cnnindonesia.com/nasional/20260103190607-20-1313250/pimpinan-ponpes-gontor-kh-amal-fathullah-zarkasyi-meninggal-dunia"
+   },
+   {
+    "tanggal": "2026/01/03 21:00:38",
+    "judul": "Relawan dari Aceh Tak Dibayar Biaya Dinas APBD: Bakti Sosial",
+    "url": "https://www.cnnindonesia.com/nasional/20260103202021-20-1313265/relawan-dari-aceh-tak-dibayar-biaya-dinas-apbd-bakti-sosial"
+   },
+   {
+    "tanggal": "2026/01/03 17:47:34",
+    "judul": "BNPB Siapkan Tenda Bagi Pelajar Korban Banjir Sumatra Mulai 5 Januari",
+    "url": "https://www.cnnindonesia.com/nasional/20260103173600-20-1313217/bnpb-siapkan-tenda-bagi-pelajar-korban-banjir-sumatra-mulai-5-januari"
+   },
+   {
+    "tanggal": "2026/01/04 18:30:53",
+    "judul": "Banjir, Tempat Wisata Sungai Lokop di Aceh Berubah Jadi Lautan Pasir",
+    "url": "https://www.cnnindonesia.com/nasional/20260104180741-20-1313453/banjir-tempat-wisata-sungai-lokop-di-aceh-berubah-jadi-lautan-pasir"
+   },
+   {
+    "tanggal": "2026/01/04 17:45:36",
+    "judul": "MA Bentuk Pansel Calon Hakim MK Pengganti Anwar Usman",
+    "url": "https://www.cnnindonesia.com/nasional/20260104173046-12-1313431/ma-bentuk-pansel-calon-hakim-mk-pengganti-anwar-usman"
+   },
+   {
+    "tanggal": "2026/01/04 19:32:44",
+    "judul": "Mendikdasmen: Pembelajaran di Lokasi Bencana Sumut Berjalan 5 Januari",
+    "url": "https://www.cnnindonesia.com/nasional/20260104192516-20-1313465/mendikdasmen-pembelajaran-di-lokasi-bencana-sumut-berjalan-5-januari"
+   },
+   {
+    "tanggal": "2026/01/04 19:45:21",
+    "judul": "Viral Mobil Lawan Arah di Tol Bandara Soetta, Pelaku Masih Diburu",
+    "url": "https://www.cnnindonesia.com/nasional/20260104192921-12-1313466/viral-mobil-lawan-arah-di-tol-bandara-soetta-pelaku-masih-diburu"
+   },
+   {
+    "tanggal": "2026/01/04 19:55:27",
+    "judul": "Warga Agam Ketakutan Banjir Bandang Susulan: Kami Tak Bisa Tidur",
+    "url": "https://www.cnnindonesia.com/nasional/20260104194027-20-1313468/warga-agam-ketakutan-banjir-bandang-susulan-kami-tak-bisa-tidur"
+   }
+  ],
+  "olahraga": [
+   {
+    "tanggal": "2026/01/01 17:42:06",
+    "judul": "Rekonstruksi Peta Prestasi Timnas Indonesia: Juara Piala AFF 2026",
+    "url": "https://www.cnnindonesia.com/olahraga/20251226154540-142-1310890/rekonstruksi-peta-prestasi-timnas-indonesia-juara-piala-aff-2026"
+   },
+   {
+    "tanggal": "2026/01/01 23:05:27",
+    "judul": "Liam Rosenior, Calon Pengganti Maresca di Chelsea",
+    "url": "https://www.cnnindonesia.com/olahraga/20260101225958-142-1312686/liam-rosenior-calon-pengganti-maresca-di-chelsea"
+   },
+   {
+    "tanggal": "2026/01/01 19:00:02",
+    "judul": "Ganda Malaysia Waspadai Indonesia di Malaysia Open 2026",
+    "url": "https://www.cnnindonesia.com/olahraga/20260101183412-170-1312664/ganda-malaysia-waspadai-indonesia-di-malaysia-open-2026"
+   },
+   {
+    "tanggal": "2026/01/01 19:35:46",
+    "judul": "Maresca di Ujung Tanduk, Bisa Dipecat Chelsea sebelum Lawan Man City",
+    "url": "https://www.cnnindonesia.com/olahraga/20260101192046-142-1312668/maresca-di-ujung-tanduk-bisa-dipecat-chelsea-sebelum-lawan-man-city"
+   },
+   {
+    "tanggal": "2026/01/01 20:45:48",
+    "judul": "Marini Akui Bagnaia Satu-satunya Pembalap yang Selevel Marquez",
+    "url": "https://www.cnnindonesia.com/olahraga/20260101203148-156-1312677/marini-akui-bagnaia-satu-satunya-pembalap-yang-selevel-marquez"
+   },
+   {
+    "tanggal": "2026/01/03 18:30:00",
+    "judul": "John Herdman Buka-bukaan Beberkan Alasan Latih Timnas Indonesia",
+    "url": "https://www.cnnindonesia.com/olahraga/20260103181756-142-1313238/john-herdman-buka-bukaan-beberkan-alasan-latih-timnas-indonesia"
+   },
+   {
+    "tanggal": "2026/01/03 21:50:00",
+    "judul": "Klasemen Super League setelah Persebaya, Persija, dan Borneo Menang",
+    "url": "https://www.cnnindonesia.com/olahraga/20260103213454-142-1313271/klasemen-super-league-setelah-persebaya-persija-dan-borneo-menang"
+   },
+   {
+    "tanggal": "2026/01/03 22:53:02",
+    "judul": "Hasil Liga Italia: Jay Idzes Ikut 'Nyerang', Sassuolo Seri Lawan Parma",
+    "url": "https://www.cnnindonesia.com/olahraga/20260103224528-142-1313278/hasil-liga-italia-jay-idzes-ikut-nyerang-sassuolo-seri-lawan-parma"
+   },
+   {
+    "tanggal": "2026/01/03 21:27:13",
+    "judul": "Hasil Liga Inggris: Gasak Nottingham, Aston Villa Salip Man City",
+    "url": "https://www.cnnindonesia.com/olahraga/20260103212334-142-1313270/hasil-liga-inggris-gasak-nottingham-aston-villa-salip-man-city"
+   },
+   {
+    "tanggal": "2026/01/02 17:55:22",
+    "judul": "Bisakah Timnas Indonesia Tembus 100 Besar Ranking FIFA di 2026?",
+    "url": "https://www.cnnindonesia.com/olahraga/20260102172918-142-1312947/bisakah-timnas-indonesia-tembus-100-besar-ranking-fifa-di-2026"
+   },
+   {
+    "tanggal": "2026/01/02 20:00:42",
+    "judul": "Agen Ungkap Status Marselino di Jendela Transfer 2026",
+    "url": "https://www.cnnindonesia.com/olahraga/20260102181833-142-1312975/agen-ungkap-status-marselino-di-jendela-transfer-2026"
+   },
+   {
+    "tanggal": "2026/01/02 23:25:29",
+    "judul": "Sambut Inisiatif Indonesia, Filipina Siap Gelar SEA Plus Youth Games",
+    "url": "https://www.cnnindonesia.com/olahraga/20260102224708-178-1313013/sambut-inisiatif-indonesia-filipina-siap-gelar-sea-plus-youth-games"
+   },
+   {
+    "tanggal": "2026/01/02 19:25:24",
+    "judul": "2 Bintang Persija Berpotensi Disimpan Lawan Persijap demi Persib",
+    "url": "https://www.cnnindonesia.com/olahraga/20260102184915-142-1312982/2-bintang-persija-berpotensi-disimpan-lawan-persijap-demi-persib"
+   },
+   {
+    "tanggal": "2026/01/05 22:16:17",
+    "judul": "Jakarta Livin' by Mandiri Luncurkan Skuad, Siap Tempur di Proliga 2026",
+    "url": "https://www.cnnindonesia.com/olahraga/20260105220531-183-1313857/jakarta-livin-by-mandiri-luncurkan-skuad-siap-tempur-di-proliga-2026"
+   },
+   {
+    "tanggal": "2026/01/05 21:40:00",
+    "judul": "Enzo Maresca Bakal Latih Manchester United Gantikan Amorim?",
+    "url": "https://www.cnnindonesia.com/olahraga/20260105202334-142-1313845/enzo-maresca-bakal-latih-manchester-united-gantikan-amorim"
+   },
+   {
+    "tanggal": "2026/01/05 20:39:19",
+    "judul": "John Herdman Terlibat Kasus Serius sebelum Latih Timnas Indonesia",
+    "url": "https://www.cnnindonesia.com/olahraga/20260105181023-142-1313791/john-herdman-terlibat-kasus-serius-sebelum-latih-timnas-indonesia"
+   },
+   {
+    "tanggal": "2026/01/05 21:21:21",
+    "judul": "Klasemen Super League setelah Persib Imbang dengan Persik",
+    "url": "https://www.cnnindonesia.com/olahraga/20260105211718-142-1313850/klasemen-super-league-setelah-persib-imbang-dengan-persik"
+   },
+   {
+    "tanggal": "2026/01/05 23:15:05",
+    "judul": "Bojan Hodak usai Persib Gagal Menang: Saya Tidak Senang dengan Wasit",
+    "url": "https://www.cnnindonesia.com/olahraga/20260105225301-142-1313864/bojan-hodak-usai-persib-gagal-menang-saya-tidak-senang-dengan-wasit"
+   },
+   {
+    "tanggal": "2026/01/04 22:20:05",
+    "judul": "Teja Waspadai Ancaman Persik yang Bakal Sulitkan Persib",
+    "url": "https://www.cnnindonesia.com/olahraga/20260104202925-142-1313478/teja-waspadai-ancaman-persik-yang-bakal-sulitkan-persib"
+   },
+   {
+    "tanggal": "2026/01/04 15:42:55",
+    "judul": "Hasil Super League: Malut United Hajar PSBS 6-2",
+    "url": "https://www.cnnindonesia.com/olahraga/20260104153913-142-1313407/hasil-super-league-malut-united-hajar-psbs-6-2"
+   }
+  ],
+  "teknologi": [
+   {
+    "tanggal": "2026/01/01 17:19:15",
+    "judul": "Deret Perangkat Apple yang Bakal Meluncur Tahun 2026, Simak Produknya",
+    "url": "https://www.cnnindonesia.com/teknologi/20251225205118-206-1310720/deret-perangkat-apple-yang-bakal-meluncur-tahun-2026-simak-produknya"
+   },
+   {
+    "tanggal": "2026/01/01 17:20:00",
+    "judul": "BMKG Prediksi Curah Hujan Awal Januari, Ini Wilayah Siaga Hujan Lebat",
+    "url": "https://www.cnnindonesia.com/teknologi/20260101162130-199-1312632/bmkg-prediksi-curah-hujan-awal-januari-ini-wilayah-siaga-hujan-lebat"
+   },
+   {
+    "tanggal": "2026/01/01 16:19:24",
+    "judul": "Fenomena Langit Januari 2026: Supermoon Hingga Hujan Meteor",
+    "url": "https://www.cnnindonesia.com/teknologi/20251231095558-199-1312177/fenomena-langit-januari-2026-supermoon-hingga-hujan-meteor"
+   },
+   {
+    "tanggal": "2026/01/02 14:31:09",
+    "judul": "Fenomena Wolf Moon Muncul Besok",
+    "url": "https://www.cnnindonesia.com/teknologi/20260102142836-199-1312855/fenomena-wolf-moon-muncul-besok"
+   },
+   {
+    "tanggal": "2026/01/02 16:30:00",
+    "judul": "Prediksi Cuaca Awal Tahun 2026",
+    "url": "https://www.cnnindonesia.com/teknologi/20260102143412-185-1312859/prediksi-cuaca-awal-tahun-2026"
+   },
+   {
+    "tanggal": "2026/01/02 18:29:25",
+    "judul": "Penjualan Lesu, Produksi Apple Vision Pro Dipangkas",
+    "url": "https://www.cnnindonesia.com/teknologi/20260102173025-206-1312949/penjualan-lesu-produksi-apple-vision-pro-dipangkas"
+   },
+   {
+    "tanggal": "2026/01/02 10:59:03",
+    "judul": "Bocoran Perubahan Desain Kamera Samsung Galaxy S26 Ultra",
+    "url": "https://www.cnnindonesia.com/teknologi/20260102105548-206-1312784/bocoran-perubahan-desain-kamera-samsung-galaxy-s26-ultra"
+   },
+   {
+    "tanggal": "2026/01/03 16:27:52",
+    "judul": "India Pamerkan Permata Kuno Peninggalan Buddha yang Hilang 127 Tahun",
+    "url": "https://www.cnnindonesia.com/teknologi/20260103151746-199-1313163/india-pamerkan-permata-kuno-peninggalan-buddha-yang-hilang-127-tahun"
+   },
+   {
+    "tanggal": "2026/01/03 11:10:05",
+    "judul": "Heboh di X Chatbot AI Grok Manipulasi Foto Perempuan Jadi Nyaris Bugil",
+    "url": "https://www.cnnindonesia.com/teknologi/20260103101611-192-1313064/heboh-di-x-chatbot-ai-grok-manipulasi-foto-perempuan-jadi-nyaris-bugil"
+   },
+   {
+    "tanggal": "2026/01/04 20:43:32",
+    "judul": "Geger Lubang Raksasa Muncul di Sumatra Barat, Ahli Buka Suara",
+    "url": "https://www.cnnindonesia.com/teknologi/20260104202940-199-1313479/geger-lubang-raksasa-muncul-di-sumatra-barat-ahli-buka-suara"
+   },
+   {
+    "tanggal": "2026/01/06 09:00:16",
+    "judul": "Kemunculan Lubang Raksasa di Sumbar Bikin Geger, Fenomena Apa Itu?",
+    "url": "https://www.cnnindonesia.com/teknologi/20260105151307-199-1313709/kemunculan-lubang-raksasa-di-sumbar-bikin-geger-fenomena-apa-itu"
+   },
+   {
+    "tanggal": "2026/01/06 17:30:00",
+    "judul": "Mengintip Deretan Gadget Canggih dan Unik di CES 2026",
+    "url": "https://www.cnnindonesia.com/teknologi/20260106130530-206-1314064/mengintip-deretan-gadget-canggih-dan-unik-di-ces-2026"
+   },
+   {
+    "tanggal": "2026/01/06 14:30:24",
+    "judul": "Komdigi Pantau Trefik Data Selama Nataru, Telkomsel Paling Ngebut",
+    "url": "https://www.cnnindonesia.com/teknologi/20260105153457-213-1313723/komdigi-pantau-trefik-data-selama-nataru-telkomsel-paling-ngebut"
+   },
+   {
+    "tanggal": "2026/01/05 18:00:10",
+    "judul": "3 dari 10 Orang RI Curhat ke AI Saat Sedih, Simak Bahayanya",
+    "url": "https://www.cnnindonesia.com/teknologi/20260105133319-185-1313673/3-dari-10-orang-ri-curhat-ke-ai-saat-sedih-simak-bahayanya"
+   },
+   {
+    "tanggal": "2026/01/05 11:52:41",
+    "judul": "Apa Itu AI Slop yang Menjadi Sorotan Bos Microsoft?",
+    "url": "https://www.cnnindonesia.com/teknologi/20260105114417-192-1313620/apa-itu-ai-slop-yang-menjadi-sorotan-bos-microsoft"
+   },
+   {
+    "tanggal": "2026/01/05 14:23:38",
+    "judul": "Komdigi Sebut Jaringan Telekomunikasi Aceh Sudah Pulih 95 Persen",
+    "url": "https://www.cnnindonesia.com/teknologi/20260105142107-213-1313692/komdigi-sebut-jaringan-telekomunikasi-aceh-sudah-pulih-95-persen"
+   },
+   {
+    "tanggal": "2026/01/05 13:30:05",
+    "judul": "Daftar Ancaman Siber yang Bayangi Sektor Telekomunikasi di 2026",
+    "url": "https://www.cnnindonesia.com/teknologi/20260105124456-213-1313642/daftar-ancaman-siber-yang-bayangi-sektor-telekomunikasi-di-2026"
+   },
+   {
+    "tanggal": "2026/01/08 14:30:08",
+    "judul": "59 Rentetan Gempa Kecil Guncang Selat Lombok, Warga Bali Wajib Waspada",
+    "url": "https://www.cnnindonesia.com/teknologi/20260108140708-199-1314908/59-rentetan-gempa-kecil-guncang-selat-lombok-warga-bali-wajib-waspada"
+   },
+   {
+    "tanggal": "2026/01/05 07:46:56",
+    "judul": "Target Ambisius Indonesia Lepas Roket ke Antariksa Sebelum 2040",
+    "url": "https://www.cnnindonesia.com/teknologi/20260105074459-199-1313524/target-ambisius-indonesia-lepas-roket-ke-antariksa-sebelum-2040"
+   },
+   {
+    "tanggal": "2026/01/08 19:15:14",
+    "judul": "Realme Balikan dengan Oppo Usai 7 Tahun Cerai",
+    "url": "https://www.cnnindonesia.com/teknologi/20260108160858-206-1314965/realme-balikan-dengan-oppo-usai-7-tahun-cerai"
+   }
+  ]
+ }
+}
