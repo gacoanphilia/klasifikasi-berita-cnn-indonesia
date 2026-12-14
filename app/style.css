@@ -1,0 +1,89 @@
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Cobalt (deal 2/3, seed classifier-tool-sorts-indonesian-e158·ec4a7335·2026-12-14·r0) · redesign: full
+ * nav: top bar over the four kept tabs, sidebar removed · signature: the verdict, category over a fifty-cell confidence meter · states: empty, short-text warning, model missing, data missing, full
+ * axes: light/grotesk-sans/cool · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: E, Streamlit owns most markup so controls are styled by data-testid hooks; kept to the hooks the app renders */
+@import url("./tokens.css");
+@import url("./base.css");
+
+/* ---------- shell ---------- */
+[data-testid="stAppViewContainer"], [data-testid="stHeader"] { background: var(--color-paper); }
+[data-testid="stHeader"] { box-shadow: none; }
+[data-testid="stDecoration"] { display: none; }
+[data-testid="stAppViewContainer"] [data-testid="stMainBlockContainer"] { max-width: 76rem; margin-inline: auto; padding: var(--space-2xl) var(--gutter) var(--space-3xl); }
+@media (max-width: 60rem) { [data-testid="stMainBlockContainer"] { padding-inline: var(--gutter); } }
+
+.bar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-xs) var(--space-lg); padding-bottom: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.bar__name { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: var(--text-xl); letter-spacing: var(--tracking-display); color: var(--color-ink); }
+.bar__line { margin: 0; color: var(--color-muted); font-size: var(--text-sm); }
+.bar__line b { color: var(--color-ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+/* ---------- type ---------- */
+[data-testid="stMarkdownContainer"] h1, [data-testid="stMarkdownContainer"] h2, [data-testid="stMarkdownContainer"] h3,
+[data-testid="stHeading"] h1, [data-testid="stHeading"] h2, [data-testid="stHeading"] h3 { font-family: var(--font-display); letter-spacing: var(--tracking-display); color: var(--color-ink); }
+[data-testid="stHeading"] h3 { font-size: var(--text-lg); font-weight: 600; }
+[data-testid="stCaptionContainer"], .muted { color: var(--color-muted); }
+.label { margin: 0 0 var(--space-xs); font-family: var(--font-display); font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); }
+
+/* ---------- tabs ---------- */
+[data-testid="stTabs"] [role="tablist"] { gap: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+[data-testid="stTabs"] [role="tab"] { flex-shrink: 0; padding-inline: 0; white-space: nowrap; font-family: var(--font-display); color: var(--color-muted); }
+[data-testid="stTabs"] [role="tab"] p { font-size: var(--text-md); font-weight: 500; white-space: nowrap; }
+[data-testid="stTabs"] [role="tablist"] { overflow-x: auto; scrollbar-width: none; }
+@media (max-width: 40rem) { [data-testid="stTabs"] [role="tablist"] { gap: var(--space-md); } }
+[data-testid="stTabs"] [role="tab"][aria-selected="true"] { color: var(--color-ink); box-shadow: inset 0 -2px 0 var(--color-accent); }
+[data-testid="stTabs"] [role="tab"]:hover { color: var(--color-ink); }
+
+/* ---------- keys ---------- */
+[data-testid="stBaseButton-secondary"], [data-testid="stBaseButton-primary"] {
+  min-height: 40px; border-radius: var(--radius-input); font-family: var(--font-display); font-weight: 500;
+  transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+}
+[data-testid="stBaseButton-secondary"] { background: var(--color-key-face); color: var(--color-ink); border: var(--rule-hair) solid var(--color-rule-2); box-shadow: var(--shadow-key); }
+[data-testid="stBaseButton-primary"] { background: var(--color-accent); color: var(--color-accent-ink); border: var(--rule-hair) solid var(--color-accent-edge); box-shadow: var(--shadow-key-accent); }
+[data-testid="stBaseButton-secondary"]:hover { color: var(--color-ink); border-color: var(--color-rule-2); background: var(--color-key-face); transform: translateY(-1px); }
+[data-testid="stBaseButton-primary"]:hover { color: var(--color-accent-ink); background: var(--color-accent-deep); border-color: var(--color-accent-edge); transform: translateY(-1px); }
+[data-testid="stBaseButton-secondary"]:active, [data-testid="stBaseButton-primary"]:active { transform: translateY(3px); box-shadow: var(--shadow-key-press); }
+[data-testid="stBaseButton-secondary"]:focus-visible, [data-testid="stBaseButton-primary"]:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+[data-testid="stBaseButton-secondary"]:disabled, [data-testid="stBaseButton-primary"]:disabled { opacity: 0.55; cursor: not-allowed; transform: none; box-shadow: none; }
+[data-testid="stBaseButton-secondary"] p, [data-testid="stBaseButton-primary"] p { font-family: var(--font-display); font-weight: 500; }
+
+/* ---------- fields ---------- */
+[data-testid="stTextArea"] textarea { font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; color: var(--color-ink); background: var(--color-key-face); }
+[data-testid="stTextArea"] [data-baseweb="textarea"] { border-color: var(--color-rule-2); }
+[data-testid="stTextArea"] [data-baseweb="textarea"]:focus-within { outline: 2px solid var(--color-focus); outline-offset: -1px; }
+[data-testid="stWidgetLabel"] p { font-family: var(--font-display); font-weight: 500; font-size: var(--text-sm); color: var(--color-ink-2); }
+
+/* ---------- stats ---------- */
+[data-testid="stMetric"] { padding-top: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
+[data-testid="stMetricLabel"] p { font-family: var(--font-display); font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); }
+[data-testid="stMetricValue"] { font-family: var(--font-display); font-weight: 600; letter-spacing: var(--tracking-display); font-variant-numeric: tabular-nums; color: var(--color-ink); }
+
+/* ---------- panels ---------- */
+[data-testid="stExpander"] details { border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper); }
+[data-testid="stExpander"] summary p { font-family: var(--font-display); font-weight: 500; }
+[data-testid="stAlert"] { border-radius: var(--radius-card); }
+
+/* ---------- the verdict (signature) ---------- */
+.verdict { padding-bottom: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.verdict__name { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: calc(var(--text-3xl) * 1.44); line-height: 1; letter-spacing: var(--tracking-display); color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
+.verdict__sure { margin: var(--space-xs) 0 var(--space-md); color: var(--color-ink-2); }
+.verdict__sure b { font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; color: var(--color-ink); }
+.meter { display: grid; grid-template-columns: repeat(50, minmax(0, 1fr)); gap: var(--space-3xs); max-width: 32rem; }
+.meter span { height: 16px; border-radius: 1px; background: var(--color-paper-3); }
+.meter span.on { background: var(--color-accent); }
+
+/* ---------- ledgers ---------- */
+.ledger { width: 100%; border-collapse: collapse; margin-top: var(--space-sm); font-size: var(--text-md); }
+.ledger caption { caption-side: top; text-align: left; padding: var(--space-md) 0 var(--space-xs); font-family: var(--font-display); font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); }
+.ledger td { padding: var(--space-xs) var(--space-sm) var(--space-xs) 0; border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
+.ledger td:first-child { width: 34%; padding-left: var(--space-xs); color: var(--color-ink); }
+.ledger td.num { width: 5.5rem; text-align: right; font-family: var(--font-display); font-weight: 500; color: var(--color-ink-2); }
+.ledger tr.top { background: var(--color-accent-wash); }
+.ledger tr.top td:first-child, .ledger tr.top td.num { font-weight: 600; color: var(--color-ink); }
+.track { height: 8px; background: var(--color-paper-3); border-radius: 1px; }
+.track i { display: block; height: 100%; width: var(--w); background: var(--color-glyph-3); border-radius: 1px; }
+.ledger tr.top .track i, .ledger--drivers .track i { background: var(--color-accent); }
+
+.empty { padding: var(--space-xl) var(--space-lg); border: var(--rule-hair) dashed var(--color-rule-2); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.empty__head { margin: 0 0 var(--space-xs); font-family: var(--font-display); font-weight: 600; font-size: var(--text-lg); color: var(--color-ink); }
+.empty p { color: var(--color-ink-2); }

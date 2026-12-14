@@ -3,11 +3,16 @@ Prototipe Streamlit — Klasifikasi Kategori Berita CNN Indonesia.
 
 Jalankan dari folder proyek:
     streamlit run app/streamlit_app.py
+
+Tampilan: tema Cobalt (Hallmark). Warna dan font ada di app/tokens.css,
+app/style.css dan .streamlit/config.toml.
 """
 from __future__ import annotations
 
+import html
 import io
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -26,8 +31,18 @@ MODEL_PATH = ROOT / "models" / "model_final.joblib"
 META_PATH = ROOT / "models" / "model_meta.json"
 RES = ROOT / "reports" / "results"
 DATA_CLEAN = ROOT / "data" / "processed" / "news_clean.csv"
+APP = Path(__file__).resolve().parent
 
-st.set_page_config(page_title="Klasifikasi Berita", page_icon="📰", layout="wide")
+st.set_page_config(page_title="Klasifikasi berita CNN Indonesia", page_icon=":material/newspaper:",
+                   layout="wide", initial_sidebar_state="collapsed")
+
+# Padanan hex token Cobalt (app/tokens.css) untuk grafik Altair dan word cloud,
+# yang tidak bisa membaca variabel CSS.
+TOKEN = {
+    "paper": "#f8fbfe", "paper-3": "#e3e8ef", "ink": "#111825", "ink-2": "#363e49", "muted": "#5d646e",
+    "rule": "#dadee4", "accent": "#0462d3", "accent-deep": "#0040bb", "accent-ink": "#f8fbfe",
+    "glyph-1": "#d0dceb", "glyph-2": "#aec3de", "glyph-3": "#7ba1d3", "glyph-4": "#4a81cc",
+}
 
 CONTOH = {
     "Olahraga": "Timnas Indonesia menang 2-1 atas Vietnam dalam laga kualifikasi Piala Dunia. "
@@ -39,6 +54,16 @@ CONTOH = {
     "Internasional": "Presiden Amerika Serikat bertemu Perdana Menteri Jepang di Tokyo untuk membahas "
                      "kerja sama keamanan di kawasan Indo-Pasifik dan ketegangan di Laut China Selatan.",
 }
+
+
+# ------------------------------------------------------------------ style
+def stylesheet() -> str:
+    """tokens.css + base.css + style.css jadi satu blok <style> (st.html tidak memuat @import lokal)."""
+    css = "\n".join((APP / f).read_text(encoding="utf-8") for f in ["tokens.css", "base.css", "style.css"])
+    return re.sub(r'@import url\("\./(tokens|base)\.css"\);', "", css)
+
+
+st.html(f"<style>{stylesheet()}</style>")
 
 
 # ------------------------------------------------------------------ loaders
@@ -59,6 +84,21 @@ model, meta = load_model()
 
 
 # ------------------------------------------------------------------ helpers
+def pct(v: float, d: int = 1) -> str:
+    """0.9447 -> '94,5%' (format angka Indonesia)."""
+    return f"{v * 100:.{d}f}%".replace(".", ",")
+
+
+def desimal(v: float, d: int = 3) -> str:
+    """0.197 -> '0,197'."""
+    return f"{v:.{d}f}".replace(".", ",")
+
+
+def ribu(n) -> str:
+    """7003 -> '7.003'; nilai non-angka dikembalikan apa adanya."""
+    return f"{int(n):,}".replace(",", ".") if isinstance(n, (int, float, np.integer, np.floating)) else str(n)
+
+
 def linear_weights(pipe):
     """Ambil (vectorizer, kelas, matriks bobot) dari pipeline; None jika tidak tersedia."""
     vec, clf = pipe.named_steps["tfidf"], pipe.named_steps["clf"]
@@ -100,78 +140,98 @@ def prediksi(teks_list: list[str]):
 
 def bar_h(df: pd.DataFrame, x: str, y: str, fmt: str = ".1%", highlight: str | None = None):
     base = alt.Chart(df).encode(
-        x=alt.X(f"{x}:Q", title=None, axis=alt.Axis(format=fmt)),
-        y=alt.Y(f"{y}:N", sort="-x", title=None),
+        x=alt.X(f"{x}:Q", title=None, axis=alt.Axis(format=fmt, grid=True, gridColor=TOKEN["rule"],
+                                                   domain=False, ticks=False, labelColor=TOKEN["muted"])),
+        y=alt.Y(f"{y}:N", sort="-x", title=None,
+                axis=alt.Axis(domain=False, ticks=False, labelColor=TOKEN["ink-2"], labelLimit=220)),
     )
-    color = (alt.condition(alt.datum[y] == highlight, alt.value("#1f77b4"), alt.value("#c7d7e8"))
-             if highlight else alt.value("#1f77b4"))
-    bars = base.mark_bar().encode(color=color, tooltip=[y, alt.Tooltip(x, format=fmt)])
-    text = base.mark_text(align="left", dx=3, color="#8a8a8a").encode(text=alt.Text(f"{x}:Q", format=fmt))
+    color = (alt.condition(alt.datum[y] == highlight, alt.value(TOKEN["accent"]), alt.value(TOKEN["glyph-2"]))
+             if highlight else alt.value(TOKEN["accent"]))
+    bars = base.mark_bar(cornerRadius=1, height={"band": 0.62}).encode(
+        color=color, tooltip=[y, alt.Tooltip(x, format=fmt)])
+    text = base.mark_text(align="left", dx=4, color=TOKEN["ink-2"]).encode(text=alt.Text(f"{x}:Q", format=fmt))
     return (bars + text).properties(height=max(150, 32 * len(df)))
 
 
-# ------------------------------------------------------------------ sidebar
-with st.sidebar:
-    st.title("📰 Klasifikasi Berita")
-    st.caption("Prototipe Text Mining — klasifikasi kategori berita CNN Indonesia")
-    if model is None:
-        st.error("Model belum ada. Jalankan `notebooks/04_modeling_skenario.ipynb` terlebih dahulu.")
-    else:
-        st.subheader("Model aktif")
-        st.write(f"**Algoritma:** {meta.get('algoritma', '-')}")
-        st.metric("Accuracy (data uji)", f"{meta.get('accuracy', 0):.2%}")
-        st.metric("F1-macro (data uji)", f"{meta.get('f1_macro', 0):.2%}")
-        st.write("**Kategori:** " + ", ".join(k.capitalize() for k in meta.get("labels", model.classes_)))
-        with st.expander("Parameter terbaik"):
-            st.json(meta.get("parameter_terbaik", {}))
-        st.caption(f"Data latih: {meta.get('n_latih', '-')} · data uji: {meta.get('n_uji', '-')}")
+def hasil_html(p: pd.Series, kb: pd.DataFrame) -> str:
+    """Putusan model: kategori, meter keyakinan 50 sel, daftar probabilitas, kata pendorong."""
+    label, yakin = p.index[0], float(p.iloc[0])
+    sel = round(yakin * 50)
+    meter = "".join(f'<span class="{"on" if i < sel else ""}"></span>' for i in range(50))
+    rows = "".join(
+        f'<tr class="{"top" if k == label else ""}"><td>{html.escape(k.capitalize())}</td>'
+        f'<td><div class="track"><i style="--w:{v * 100:.1f}%"></i></div></td>'
+        f'<td class="num">{pct(v)}</td></tr>'
+        for k, v in p.items())
+    out = (f'<div class="verdict"><p class="label">Prediksi kategori</p>'
+           f'<p class="verdict__name">{html.escape(label.capitalize())}</p>'
+           f'<p class="verdict__sure">Keyakinan model <b>{pct(yakin)}</b></p>'
+           f'<div class="meter" role="img" aria-label="Keyakinan {pct(yakin)}">{meter}</div></div>'
+           f'<table class="ledger"><caption>Probabilitas tiap kategori</caption><tbody>{rows}</tbody></table>')
+    if not kb.empty:
+        mx = float(kb["kontribusi"].max())
+        drows = "".join(
+            f'<tr><td>{html.escape(str(r.kata))}</td>'
+            f'<td><div class="track"><i style="--w:{r.kontribusi / mx * 100:.1f}%"></i></div></td>'
+            f'<td class="num">{desimal(r.kontribusi)}</td></tr>'
+            for r in kb.itertuples())
+        out += (f'<table class="ledger ledger--drivers"><caption>Kata yang paling mendorong prediksi '
+                f'{html.escape(label)}</caption><tbody>{drows}</tbody></table>')
+    return out
+
+
+# ------------------------------------------------------------------ top bar
+if model is None:
+    st.html('<header class="bar"><p class="bar__name">Klasifikasi berita</p>'
+            '<p class="bar__line">Model belum dimuat</p></header>')
+    st.error("Model belum ada. Jalankan `notebooks/04_modeling_skenario.ipynb` terlebih dahulu.")
+else:
+    st.html('<header class="bar"><p class="bar__name">Klasifikasi berita</p>'
+            f'<p class="bar__line">{html.escape(meta.get("algoritma", "-"))}, '
+            f'F1-macro <b>{pct(meta.get("f1_macro", 0), 2)}</b> pada '
+            f'<b>{ribu(meta.get("n_uji", "-"))}</b> berita uji CNN Indonesia</p></header>')
 
 tab_pred, tab_eval, tab_eda, tab_about = st.tabs(
-    ["🔎 Klasifikasi", "📊 Evaluasi Model", "🔤 Eksplorasi Data", "ℹ️ Tentang"])
+    ["Klasifikasi", "Evaluasi model", "Eksplorasi data", "Tentang"])
 
 # ================================================================== KLASIFIKASI
 with tab_pred:
     if model is None:
         st.info("Model belum tersedia.")
     else:
-        mode = st.radio("Sumber input", ["Ketik / tempel teks", "Unggah file (.txt / .csv)"], horizontal=True)
+        mode = st.segmented_control("Sumber input", ["Ketik / tempel teks", "Unggah file (.txt / .csv)"],
+                                    default="Ketik / tempel teks", label_visibility="collapsed")
+        mode = mode or "Ketik / tempel teks"
 
         if mode == "Ketik / tempel teks":
-            st.write("Contoh cepat:")
-            cols = st.columns(len(CONTOH))
-            for col, (nama, teks) in zip(cols, CONTOH.items()):
-                if col.button(nama, width="stretch"):
-                    st.session_state["teks_input"] = teks
-            teks = st.text_area("Teks berita (judul dan/atau isi)", key="teks_input", height=200,
-                                placeholder="Tempel judul dan isi berita di sini…")
-            if st.button("Klasifikasikan", type="primary", disabled=not teks.strip()):
-                bersih, proba = prediksi([teks])
-                p = proba.iloc[0].sort_values(ascending=False)
-                label = p.index[0]
-                if len(bersih[0].split()) < 5:
-                    st.warning("Teks sangat pendek setelah preprocessing; hasil bisa kurang akurat.")
-
-                c1, c2 = st.columns([1, 2])
-                with c1:
-                    st.metric("Prediksi kategori", label.capitalize(), f"keyakinan {p.iloc[0]:.1%}",
-                              delta_color="off")
-                    st.write("**3 kategori teratas**")
-                    for k, v in p.head(3).items():
-                        st.progress(float(v), text=f"{k.capitalize()} — {v:.1%}")
-                with c2:
-                    dfp = p.rename_axis("kategori").reset_index(name="probabilitas")
-                    st.altair_chart(bar_h(dfp, "probabilitas", "kategori", highlight=label),
-                                    width="stretch")
-
-                kb = kata_berpengaruh(bersih[0], label)
-                if not kb.empty:
-                    st.write(f"**Kata yang paling mendorong prediksi _{label}_**")
-                    st.altair_chart(bar_h(kb, "kontribusi", "kata", fmt=".3f"), width="stretch")
-                with st.expander("Lihat hasil preprocessing"):
-                    st.code(bersih[0] or "(kosong)", language=None)
+            kiri, kanan = st.columns([5, 6], gap="large")
+            with kiri:
+                st.html('<p class="label">Coba contoh</p>')
+                cols = st.columns(2)
+                for i, (nama, teks) in enumerate(CONTOH.items()):
+                    if cols[i % 2].button(nama, width="stretch"):
+                        st.session_state["teks_input"] = teks
+                teks = st.text_area("Teks berita (judul dan/atau isi)", key="teks_input", height=240,
+                                    placeholder="Tempel judul dan isi berita di sini…")
+                jalan = st.button("Klasifikasikan", type="primary", disabled=not teks.strip(),
+                                  width="stretch")
+            with kanan:
+                if jalan:
+                    bersih, proba = prediksi([teks])
+                    p = proba.iloc[0].sort_values(ascending=False)
+                    label = p.index[0]
+                    if len(bersih[0].split()) < 5:
+                        st.warning("Teks sangat pendek setelah preprocessing; hasil bisa kurang akurat.")
+                    st.html(hasil_html(p, kata_berpengaruh(bersih[0], label)))
+                    with st.expander("Lihat hasil preprocessing"):
+                        st.code(bersih[0] or "(kosong)", language=None)
+                else:
+                    st.html('<div class="empty"><p class="empty__head">Belum ada teks yang dinilai</p>'
+                            '<p>Pilih contoh atau tempel berita di kiri, lalu tekan Klasifikasikan. '
+                            'Kategori, keyakinan model dan kata pendorongnya muncul di sini.</p></div>')
 
         else:
-            st.caption("**.txt** → satu berita per file. **.csv** → satu berita per baris; "
+            st.caption("**.txt**: satu berita per file. **.csv**: satu berita per baris; "
                        "kolom teks bernama `isi`, `teks`, `text`, atau `judul` (+`isi`).")
             files = st.file_uploader("Unggah file", type=["txt", "csv"], accept_multiple_files=True)
             if files:
@@ -197,7 +257,7 @@ with tab_pred:
                         _, proba = prediksi(data["teks"].tolist())
                     data["prediksi"] = proba.idxmax(axis=1)
                     data["keyakinan"] = proba.max(axis=1)
-                    c1, c2 = st.columns([2, 1])
+                    c1, c2 = st.columns([2, 1], gap="large")
                     c1.dataframe(
                         data.assign(teks=data["teks"].str[:150] + "…"),
                         width="stretch", hide_index=True,
@@ -216,40 +276,49 @@ with tab_eval:
         st.info("Hasil evaluasi belum ada. Jalankan notebook 04 terlebih dahulu.")
     else:
         st.subheader("Performa model final pada data uji")
+        st.caption(f"{meta.get('algoritma', '-')}, dilatih dengan {ribu(meta.get('n_latih', '-'))} berita "
+                   f"dan diuji pada {ribu(meta.get('n_uji', '-'))} berita.")
         c = st.columns(4)
         for col, k, n in zip(c, ["accuracy", "precision_macro", "recall_macro", "f1_macro"],
                              ["Accuracy", "Precision (macro)", "Recall (macro)", "F1 (macro)"]):
-            col.metric(n, f"{meta.get(k, 0):.1%}")
+            col.metric(n, pct(meta.get(k, 0), 2))
+        with st.expander("Parameter terbaik"):
+            st.dataframe(pd.DataFrame(
+                [{"parameter": k, "nilai": str(v)} for k, v in meta.get("parameter_terbaik", {}).items()]),
+                hide_index=True, width="stretch")
 
-        c1, c2 = st.columns([3, 2])
+        c1, c2 = st.columns([3, 2], gap="large")
         with c1:
-            st.write("**Confusion matrix**")
+            st.subheader("Confusion matrix")
             normal = st.toggle("Tampilkan proporsi per kelas asli", value=True)
             m = cm.div(cm.sum(axis=1), axis=0) if normal else cm
             long = m.rename_axis("asli").reset_index().melt("asli", var_name="prediksi", value_name="nilai")
             fmt = ".2f" if normal else "d"
-            heat = alt.Chart(long).mark_rect().encode(
-                x=alt.X("prediksi:N", title="Prediksi"), y=alt.Y("asli:N", title="Asli"),
-                color=alt.Color("nilai:Q", scale=alt.Scale(scheme="blues"), legend=None),
+            heat = alt.Chart(long).mark_rect(stroke=TOKEN["paper"], strokeWidth=2).encode(
+                x=alt.X("prediksi:N", title="Prediksi", axis=alt.Axis(labelAngle=0, domain=False, ticks=False)),
+                y=alt.Y("asli:N", title="Asli", axis=alt.Axis(domain=False, ticks=False)),
+                color=alt.Color("nilai:Q", legend=None, scale=alt.Scale(
+                    range=[TOKEN["paper-3"], TOKEN["glyph-2"], TOKEN["accent"], TOKEN["accent-deep"]])),
                 tooltip=["asli", "prediksi", alt.Tooltip("nilai:Q", format=fmt)])
             txt = alt.Chart(long).mark_text().encode(
                 x="prediksi:N", y="asli:N", text=alt.Text("nilai:Q", format=fmt),
-                color=alt.condition(alt.datum.nilai > long["nilai"].max() / 2, alt.value("white"),
-                                    alt.value("black")))
+                color=alt.condition(alt.datum.nilai > long["nilai"].max() / 2, alt.value(TOKEN["accent-ink"]),
+                                    alt.value(TOKEN["ink"])))
             st.altair_chart((heat + txt).properties(height=380), width="stretch")
         with c2:
-            st.write("**Classification report**")
+            st.subheader("Classification report")
             if rep is not None:
-                st.dataframe(rep.style.format("{:.3f}"), width="stretch")
+                st.dataframe(rep.style.format("{:.3f}").format(ribu, subset=["support"]),
+                             width="stretch")
 
         st.divider()
         st.subheader("Hasil skenario pengujian")
         skenario = {
-            "1 · Variasi preprocessing": ("skenario1_preprocessing.csv", "preprocessing"),
-            "2 · Metode ekstraksi fitur": ("skenario2_fitur.csv", "fitur"),
-            "3 · Perbandingan algoritma": ("skenario3_algoritma.csv", "algoritma"),
-            "4 · Input & rasio data": ("skenario4_input_rasio.csv", None),
-            "5 · Hyperparameter tuning": ("skenario5_tuning.csv", "model"),
+            "Skenario 1: variasi preprocessing": ("skenario1_preprocessing.csv", "preprocessing"),
+            "Skenario 2: metode ekstraksi fitur": ("skenario2_fitur.csv", "fitur"),
+            "Skenario 3: perbandingan algoritma": ("skenario3_algoritma.csv", "algoritma"),
+            "Skenario 4: input dan rasio data": ("skenario4_input_rasio.csv", None),
+            "Skenario 5: hyperparameter tuning": ("skenario5_tuning.csv", "model"),
         }
         pilih = st.selectbox("Pilih skenario", list(skenario))
         fname, kunci = skenario[pilih]
@@ -261,16 +330,21 @@ with tab_eval:
             skala = alt.Scale(domain=[lo, 1.0])
             if kunci is None:
                 kunci = "variasi"
-                d = d.assign(variasi=d["input"] + " · " + d["rasio_latih_uji"])
-                warna = alt.Color("input:N", title="Input")
+                d = d.assign(variasi=d["input"] + ", " + d["rasio_latih_uji"])
+                warna = alt.Color("input:N", title="Input", scale=alt.Scale(range=[TOKEN["glyph-3"], TOKEN["accent"]]))
             else:
-                warna = alt.value("#1f77b4")
+                terbaik = d.loc[d["f1_macro"].idxmax(), kunci]
+                warna = alt.condition(alt.datum[kunci] == terbaik, alt.value(TOKEN["accent"]),
+                                      alt.value(TOKEN["glyph-2"]))
             base = alt.Chart(d).encode(
-                y=alt.Y(f"{kunci}:N", title=None, sort="-x", axis=alt.Axis(labelLimit=260)),
-                x=alt.X("f1_macro:Q", title="F1-macro", scale=skala),
+                y=alt.Y(f"{kunci}:N", title=None, sort="-x",
+                        axis=alt.Axis(labelLimit=260, domain=False, ticks=False, labelColor=TOKEN["ink-2"])),
+                x=alt.X("f1_macro:Q", title="F1-macro", scale=skala,
+                        axis=alt.Axis(gridColor=TOKEN["rule"], domain=False, ticks=False)),
                 tooltip=[kunci, alt.Tooltip("f1_macro", format=".4f"), alt.Tooltip("accuracy", format=".4f")])
-            ch = base.mark_bar(clip=True).encode(color=warna) + base.mark_text(
-                align="left", dx=3, color="#8a8a8a").encode(text=alt.Text("f1_macro:Q", format=".4f"))
+            ch = base.mark_bar(cornerRadius=1, height={"band": 0.62}).encode(x2=alt.datum(lo), color=warna) + \
+                base.mark_text(align="left", dx=4, color=TOKEN["ink-2"]).encode(
+                    text=alt.Text("f1_macro:Q", format=".4f"))
             st.altair_chart(ch.properties(height=max(160, 40 * len(d))), width="stretch")
             num = d.select_dtypes("number").columns
             st.dataframe(d.style.format({c: "{:.4f}" for c in num if d[c].dtype.kind == "f"}),
@@ -284,26 +358,32 @@ with tab_eda:
     else:
         data = data.fillna("")
         c1, c2, c3 = st.columns(3)
-        c1.metric("Jumlah berita", f"{len(data):,}")
+        c1.metric("Jumlah berita", ribu(len(data)))
         c2.metric("Jumlah kategori", data["kategori"].nunique())
-        c3.metric("Rata-rata token / berita", f"{data['text_final'].str.split().str.len().mean():.0f}")
+        c3.metric("Rata-rata token per berita", f"{data['text_final'].str.split().str.len().mean():.0f}")
 
+        st.subheader("Berita per kategori")
         dist = data["kategori"].value_counts().rename_axis("kategori").reset_index(name="jumlah")
         st.altair_chart(bar_h(dist, "jumlah", "kategori", fmt="d"), width="stretch")
 
+        st.subheader("Kata terbanyak")
         kat = st.selectbox("Kategori", sorted(data["kategori"].unique()))
         cnt = Counter(w for t in data.loc[data["kategori"] == kat, "text_final"] for w in t.split())
         top = pd.DataFrame(cnt.most_common(20), columns=["kata", "frekuensi"])
         try:
+            from matplotlib.colors import LinearSegmentedColormap
             from wordcloud import WordCloud
-            wc_img = WordCloud(width=900, height=450, background_color="white",
-                               colormap="viridis", max_words=100).generate_from_frequencies(cnt).to_array()
+            peta = LinearSegmentedColormap.from_list(
+                "cobalt", [TOKEN["glyph-3"], TOKEN["glyph-4"], TOKEN["accent"], TOKEN["accent-deep"], TOKEN["ink"]])
+            wc_img = WordCloud(width=900, height=450, background_color=TOKEN["paper"], colormap=peta,
+                               font_path=None, max_words=100, prefer_horizontal=1.0,
+                               ).generate_from_frequencies(cnt).to_array()
         except Exception as e:  # wordcloud gagal dimuat (mis. path Windows terlalu panjang)
             wc_img = None
             st.caption(f"Word cloud tidak tersedia ({type(e).__name__}); ditampilkan grafik frekuensi.")
         if wc_img is not None:
-            c1, c2 = st.columns([3, 2])
-            c1.image(wc_img, caption=f"Word cloud — {kat}", width="stretch")
+            c1, c2 = st.columns([3, 2], gap="large")
+            c1.image(wc_img, caption=f"Word cloud kategori {kat}", width="stretch")
             c2.altair_chart(bar_h(top, "frekuensi", "kata", fmt="d"), width="stretch")
         else:
             st.altair_chart(bar_h(top, "frekuensi", "kata", fmt="d"), width="stretch")
@@ -323,7 +403,7 @@ Prototipe klasifikasi kategori berita berbahasa Indonesia untuk tugas akhir mata
 - Sumber: scraping mandiri dari [CNN Indonesia](https://www.cnnindonesia.com) (robots.txt mengizinkan)
 - Kanal/label: Nasional, Internasional, Ekonomi, Olahraga, Teknologi, Hiburan
 - Periode: 1 Januari – 30 November 2026
-- Metode: halaman indeks per kanal per tanggal → halaman artikel (`src/scraper.py`)
+- Metode: halaman indeks per kanal per tanggal, lalu halaman artikel (`src/scraper.py`)
 
 **Tahapan text mining**
 1. Pengumpulan data (scraping)
@@ -334,5 +414,5 @@ Prototipe klasifikasi kategori berita berbahasa Indonesia untuk tugas akhir mata
 6. Prototipe Streamlit (aplikasi ini)
 """)
     if log is not None:
-        st.write("**Jumlah data per tahap cleaning**")
+        st.subheader("Jumlah data per tahap cleaning")
         st.dataframe(log, hide_index=True)

@@ -1,0 +1,28 @@
+# Tema Cobalt (Hallmark). Warna adalah padanan hex dari token OKLCH di app/tokens.css.
+[client]
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+primaryColor = "#0462d3"
+backgroundColor = "#f8fbfe"
+secondaryBackgroundColor = "#eff3f8"
+textColor = "#111825"
+borderColor = "#dadee4"
+dataframeBorderColor = "#dadee4"
+dataframeHeaderBackgroundColor = "#eff3f8"
+dataframeHeaderTextColor = "#5d646e"
+linkColor = "#0462d3"
+codeTextColor = "#111825"
+codeBackgroundColor = "#eff3f8"
+showWidgetBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+baseFontSize = 16
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap"
+headingFont = "'Familjen Grotesk':https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+headingFontWeights = [600, 600, 600, 500, 500, 500]
+metricValueFontWeight = 600
+chartCategoricalColors = ["#0462d3", "#7ba1d3", "#363e49", "#aec3de", "#5d646e", "#0040bb"]
+chartSequentialColors = ["#f8fbfe", "#e3f0ff", "#d0dceb", "#aec3de", "#7ba1d3", "#4a81cc", "#0462d3", "#0040bb", "#003d98", "#111825"]

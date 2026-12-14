@@ -10,3 +10,6 @@ data/raw/test_news.csv
 data/raw/test_urls.csv
 data/raw/scrape_log.txt
 data/processed/news_clean.csv
+
+# catatan alat desain (lokal)
+.hallmark/
