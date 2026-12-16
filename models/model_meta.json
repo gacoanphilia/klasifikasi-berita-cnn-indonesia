@@ -25,5 +25,5 @@
   "n_latih": 7003,
   "n_uji": 1751,
   "input": "text_final (judul + isi, stopword removal + stemming)",
-  "dibuat": "2026-12-12 23:27"
+  "dibuat": "2026-12-17 01:05"
 }
